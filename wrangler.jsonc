@@ -1,0 +1,13 @@
+{
+  // Cloudflare Workers: serve the VitePress build as static assets (no Worker script).
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "kylin-guide",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./docs/.vitepress/dist",
+    // VitePress cleanUrls: /foo -> foo.html
+    "html_handling": "auto-trailing-slash",
+    // Serve VitePress's 404.html for unknown paths
+    "not_found_handling": "404-page"
+  }
+}
