@@ -1,0 +1,46 @@
+/* Jade-green brand to match the Kylin avatar */
+:root {
+  --vp-c-brand-1: #1f9d6b;
+  --vp-c-brand-2: #27b47c;
+  --vp-c-brand-3: #1f9d6b;
+  --vp-c-brand-soft: rgba(31, 157, 107, 0.14);
+}
+
+.dark {
+  --vp-c-brand-1: #5fd4a0;
+  --vp-c-brand-2: #3fbf86;
+  --vp-c-brand-3: #27a06c;
+  --vp-c-brand-soft: rgba(95, 212, 160, 0.16);
+}
+
+/* Round avatar in the top-left nav */
+.VPNavBarTitle .logo {
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* "Work in progress" cards on the home grid: muted link text */
+.VPFeature[href$="/server/"] .link-text-value,
+.VPFeature[href$="/deploy/"] .link-text-value,
+.VPFeature[href$="/ssl/"] .link-text-value,
+.VPFeature[href$="/email/"] .link-text-value,
+.VPFeature[href$="/security/"] .link-text-value {
+  color: var(--vp-c-text-3);
+}
+
+/* Click-to-zoom screenshots */
+.vp-doc img {
+  cursor: zoom-in;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 8px;
+}
+
+.medium-zoom-overlay {
+  z-index: 100;
+}
+
+.medium-zoom-image--opened {
+  z-index: 101;
+  cursor: zoom-out;
+  border: none;
+}
